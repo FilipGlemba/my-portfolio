@@ -25,7 +25,7 @@ Point an agent or a person here when they need to:
   NotaFlow (an app for bands, a two-person SOČ student-competition
   project — Filip owns the Express/Prisma backend, auth, sheet-music
   archive, PDF contracts and travel-cost calculator), plus the website of
-  his band Mozaika and a client project.
+  his band Mozaika (launching soon).
 
 This is not the right place for: general web-dev tutorials, hiring
 developers other than Filip, or anything unrelated to his own work.
@@ -35,6 +35,7 @@ developers other than Filip, or anything unrelated to his own work.
 - [Portfolio homepage](https://filip-glemba.vercel.app/): services, how it works, projects, about, FAQ, contact form
 - [FitGear e-shop (live demo)](https://fitgear-eshop.vercel.app/): full-stack Next.js e-commerce app — auth, catalog, cart, demo checkout (Stripe-ready), admin dashboard
 - [FitGear e-shop source](https://github.com/FilipGlemba/my-portfolio/tree/master/eshop): the actual code behind the demo
+- [NotaFlow (live app)](https://notaflow.onrender.com/): app for bands, sign-in required; the free server may take a moment to wake up
 - [GitHub profile](https://github.com/FilipGlemba): all public repositories
 
 ## Optional
