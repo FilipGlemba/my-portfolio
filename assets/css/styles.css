@@ -295,6 +295,8 @@ img { max-width:100%; display:block }
     transition:opacity .35s var(--ease), transform .45s var(--ease);
     pointer-events:none;
   }
+  /* Posledný riadok je nižší ako screenshot: zarovnať k spodku, inak pretečie pod sekciu */
+  .set-item:last-child .set-shot { top:auto; bottom:1.6rem }
   /* Predvolene svieti .is-default, kým používateľ nevyberie iný so screenshotom */
   .is-default .set-shot { opacity:1; transform:none }
   .setlist:has(.has-shot:hover) .set-shot,
