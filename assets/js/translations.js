@@ -4,35 +4,35 @@ const translations = {
     // NAV
     skipLink: 'Preskočiť na obsah',
     langToggleLabel: 'Switch to English',
-    pageTitle: 'Filip Glemba — Weby pre kapely a hudobníkov',
+    pageTitle: 'Filip Glemba — tvorba webov',
     servicesNav: 'Služby',
     projectsNav: 'Projekty',
     about: 'O mne',
     contact: 'Kontakt →',
 
     // HERO
-    heroTitle: 'Muzikant, ktorý robí weby.',
-    heroDesc: 'Kapelám, hudobníkom a podujatiam robím weby, kde fanúšikovia nájdu koncerty, hudbu aj kontakt na booking – bez hľadania po Facebooku.',
+    heroTitle: 'Som Filip a robím weby.',
+    heroDesc: 'Pre firmy, kapely aj jednotlivcov – od jednoduchej prezentácie po e-shop. Rýchle, prehľadné a dobré na mobile.',
     heroCta: 'Konzultácia zdarma',
     viewProjects: 'Ukážky práce',
 
     // SERVICES
     servicesTitle: 'Čo robím',
-    svcMainTag: 'Hlavné zameranie',
+    svcMainTag: 'Od návrhu po spustenie',
     svcBandTitle: 'Web pre kapelu alebo hudobníka',
-    svcBandDesc: 'Jedno miesto, kde fanúšikovia aj organizátori nájdu všetko podstatné. Termíny koncertov si vieš meniť sám.',
-    svcBand1: 'Koncerty a termíny',
-    svcBand2: 'Hudba zo Spotify a YouTube',
-    svcBand3: 'Galéria a press kit na stiahnutie',
-    svcBand4: 'Kontakt a formulár na booking',
+    svcBandDesc: 'Koncerty, hudba, galéria a kontakt na booking na jednom mieste. Termíny si vieš meniť sám.',
     svcEventTitle: 'Web pre podujatie',
     svcEventDesc: 'Festival, koncert či ples – všetko, čo návštevník potrebuje vedieť pred príchodom.',
     svcPortfolioTitle: 'Osobné portfólio',
-    svcPortfolioDesc: 'Pre hudobníkov, fotografov, študentov či freelancerov, ktorí sa chcú ukázať. Ako toto, ktoré práve čítaš.',
-    svcBusinessTitle: 'Web pre menšiu firmu',
-    svcBusinessDesc: 'Prezentačný web pre kaderníctvo, reštauráciu či remeselníka – služby, otváracie hodiny a kontakt.',
+    svcPortfolioDesc: 'Pre fotografov, hudobníkov, študentov či freelancerov, ktorí sa chcú ukázať. Ako toto, ktoré práve čítaš.',
+    svcBusinessTitle: 'Web pre firmu alebo živnosť',
+    svcBusinessDesc: 'Prezentačný web pre kaderníctvo, reštauráciu, remeselníka či kanceláriu – aby ťa ľudia našli na Googli a hneď vedeli, čo ponúkaš.',
+    svcBusiness1: 'Služby a cenník',
+    svcBusiness2: 'Fotky a referencie',
+    svcBusiness3: 'Otváracie hodiny a mapa',
+    svcBusiness4: 'Kontaktný formulár',
     svcCareTitle: 'Správa webu',
-    svcCareDesc: 'Pridám nové koncerty, fotky a zmením texty, aby si sa o web nemusel starať.',
+    svcCareDesc: 'Pridám nové fotky, termíny a texty, aby si sa o web nemusel starať.',
     svcEvent1: 'Program a účinkujúci',
     svcEvent2: 'Mapa a doprava',
     svcEvent3: 'Odkaz na vstupenky',
@@ -68,9 +68,10 @@ const translations = {
     codeEnjoy: 'stretávajú.',
     aboutDesc1: 'Na akordeón ma mama prihlásila, keď som mal päť. Spočiatku som ho nemal rád – u učiteľa som celú hodinu nezahral ani tón, hoci doma mi to išlo bez problémov. Zlom prišiel v detskom folklórnom súbore Liptáčik, kde som sa rýchlo posunul. Dnes aktívne hrávam vo FS Liptov a v kapele Mozaika. Takisto po deviatich rokoch na ZUŠ v štúdiu pokračujem.',
     aboutDesc2: 'K webom som sa dostal sám – zaujímalo ma, ako fungujú, tak som skúšal. Naplno ma to chytilo v deviatom ročníku na Web Developer kurze v Bratislave, kde vznikli aj prvé kroky k tomuto portfóliu. Dnes robím v HTML, CSS a JavaScripte, väčšie projekty v Reacte a Next.js, a študujem na SSOSTA (Informačné a digitálne technológie, 3. ročník).',
-    aboutDesc3: 'Prečo weby pre kapely? Keď chcem zistiť, kde hrá nejaká kapela, prvé, čo urobím, je Google. A väčšinou nájdem len Facebook s termínmi spred roka. Vlastný web dá kapele viditeľnosť a jedno miesto, kde je všetko aktuálne – rýchle aj na mobile a bez sledovania návštevníkov.',
+    aboutDesc3: 'Prečo weby? Baví ma, keď z nápadu vznikne niečo, čo ľudia naozaj používajú. Či ide o kapelu, kaderníctvo alebo e-shop, cieľ je rovnaký: web, ktorý je rýchly, dobre vyzerá na mobile a ľudia na ňom hneď nájdu, čo hľadajú.',
     aboutDesc4: 'Keď práve nehrám ani nekódujem, robím na SOČ-ke, počúvam hudbu alebo športujem.',
     letsChat: 'Porozprávajme sa →',
+    photoCredit: 'Fotky',
 
 
     // FAQ
@@ -79,7 +80,7 @@ const translations = {
     faq1A: 'Závisí od rozsahu. Po krátkej konzultácii dostaneš presnú cenovú ponuku – bez záväzkov.',
     faq2Q: 'Ako dlho to trvá?',
     faq2A: 'Jednoduchý web zvyčajne 2 – 4 týždne od chvíle, keď mám texty a fotky.',
-    faq3Q: 'Môžem si koncerty a texty meniť sám?',
+    faq3Q: 'Môžem si texty a fotky meniť sám?',
     faq3A: 'Áno. Ukážem ti, ako na to – alebo to za teba urobím v rámci správy webu.',
     faq4Q: 'Čo potrebujem pripraviť?',
     faq4A: 'Texty, fotky a logo, ak ich máš. Ak nie, poradím ti, kde začať.',
@@ -92,7 +93,7 @@ const translations = {
     contact: 'Kontakt →',
     letsTalk: 'Porozprávajme',
     contactAbout: 'sa.',
-    contactDesc: 'Máš kapelu, podujatie alebo potrebuješ web či portfólio? Napíš mi, čo potrebuješ – prvá konzultácia je zadarmo a ozvem sa do dvoch dní.',
+    contactDesc: 'Potrebuješ web pre firmu, kapelu, podujatie alebo pre seba? Napíš mi, čo potrebuješ – prvá konzultácia je zadarmo a ozvem sa do dvoch dní.',
     formName: 'Meno',
     formEmail: 'Email',
     formType: 'Čo potrebuješ?',
@@ -115,42 +116,42 @@ const translations = {
     privacyLink: 'Ochrana osobných údajov',
 
     // FOOTER
-    footer: 'Weby pre hudobníkov a menšie firmy'
+    footer: 'Weby na mieru'
   },
 
   en: {
     // NAV
     skipLink: 'Skip to content',
     langToggleLabel: 'Prepnúť do slovenčiny',
-    pageTitle: 'Filip Glemba — Websites for bands and musicians',
+    pageTitle: 'Filip Glemba — web development',
     servicesNav: 'Services',
     projectsNav: 'Projects',
     about: 'About',
     contact: 'Contact →',
 
     // HERO
-    heroTitle: 'A musician who builds websites.',
-    heroDesc: 'I build websites for bands, musicians and events, where fans find gigs, music and a booking contact – without digging through Facebook.',
+    heroTitle: 'I’m Filip and I build websites.',
+    heroDesc: 'For businesses, bands and individuals – from a simple presentation site to an online shop. Fast, clear and good on a phone.',
     heroCta: 'Free consultation',
     viewProjects: 'See my work',
 
     // SERVICES
     servicesTitle: 'What I do',
-    svcMainTag: 'Main focus',
+    svcMainTag: 'From design to launch',
     svcBandTitle: 'Website for a band or musician',
-    svcBandDesc: 'One place where fans and promoters find everything that matters. You can update your gig dates yourself.',
-    svcBand1: 'Gigs and dates',
-    svcBand2: 'Music from Spotify and YouTube',
-    svcBand3: 'Gallery and a downloadable press kit',
-    svcBand4: 'Contact and booking form',
+    svcBandDesc: 'Gigs, music, gallery and a booking contact in one place. You can update the dates yourself.',
     svcEventTitle: 'Event website',
     svcEventDesc: 'A festival, concert or ball – everything visitors need to know before they arrive.',
     svcPortfolioTitle: 'Personal portfolio',
-    svcPortfolioDesc: 'For musicians, photographers, students or freelancers who want to show their work. Like the one you’re reading.',
-    svcBusinessTitle: 'Small business website',
-    svcBusinessDesc: 'A website for a hair salon, restaurant or tradesperson – services, opening hours and contact.',
+    svcPortfolioDesc: 'For photographers, musicians, students or freelancers who want to show their work. Like the one you’re reading.',
+    svcBusinessTitle: 'Website for a business or sole trader',
+    svcBusinessDesc: 'A presentation website for a hair salon, restaurant, tradesperson or office – so people find you on Google and see straight away what you offer.',
+    svcBusiness1: 'Services and prices',
+    svcBusiness2: 'Photos and references',
+    svcBusiness3: 'Opening hours and map',
+    svcBusiness4: 'Contact form',
     svcCareTitle: 'Website care',
-    svcCareDesc: 'I add new gigs and photos and update texts, so you don’t have to worry about the website.',
+    svcCareDesc: 'I add new photos, dates and texts, so you don’t have to worry about the website.',
     svcEvent1: 'Schedule and line-up',
     svcEvent2: 'Map and getting there',
     svcEvent3: 'Link to tickets',
@@ -186,9 +187,10 @@ const translations = {
     codeEnjoy: 'code.',
     aboutDesc1: 'My mum signed me up for accordion lessons when I was five. At first I didn’t like it – at lessons I wouldn’t play a single note for the whole hour, even though at home it went fine. Things changed in the children’s folk ensemble Liptáčik, where I improved quickly. Today I play in the folk ensemble FS Liptov and in the band Mozaika. After nine years at art school, I’m also continuing my studies there.',
     aboutDesc2: 'I got into websites on my own – I was curious how they work, so I tried things out. What really got me hooked was a Web Developer course in Bratislava in ninth grade, where I also took the first steps towards this portfolio. Today I work with HTML, CSS and JavaScript, bigger projects in React and Next.js, and I study Information and Digital Technologies at SSOSTA (3rd year).',
-    aboutDesc3: 'So why websites for bands? When I want to know where a band is playing, the first thing I do is google it. Usually I only find a Facebook page with dates from a year ago. A website gives a band visibility and one place where everything is up to date – fast on phones and without tracking visitors.',
+    aboutDesc3: 'Why websites? I enjoy turning an idea into something people actually use. Whether it’s a band, a hair salon or an online shop, the goal is the same: a website that is fast, looks good on a phone and lets people find what they need straight away.',
     aboutDesc4: 'When I’m not playing or coding, I’m working on my SOČ project, listening to music or doing sports.',
     letsChat: 'Let’s talk →',
+    photoCredit: 'Photos',
 
 
     // FAQ
@@ -197,7 +199,7 @@ const translations = {
     faq1A: 'It depends on the scope. After a short consultation you get an exact quote – no strings attached.',
     faq2Q: 'How long does it take?',
     faq2A: 'A simple website usually takes 2 – 4 weeks from the moment I have the texts and photos.',
-    faq3Q: 'Can I update gigs and texts myself?',
+    faq3Q: 'Can I update texts and photos myself?',
     faq3A: 'Yes. I’ll show you how – or I’ll do it for you as part of website care.',
     faq4Q: 'What do I need to prepare?',
     faq4A: 'Texts, photos and a logo if you have them. If not, I’ll help you get started.',
@@ -210,7 +212,7 @@ const translations = {
     contact: 'Contact →',
     letsTalk: 'Let’s talk',
     contactAbout: 'about it.',
-    contactDesc: 'Have a band or an event, or need a website or portfolio? Tell me what you need – the first consultation is free and I’ll reply within two days.',
+    contactDesc: 'Need a website for your business, band, event or yourself? Tell me what you need – the first consultation is free and I’ll reply within two days.',
     formName: 'Name',
     formEmail: 'Email',
     formType: 'What do you need?',
@@ -233,6 +235,6 @@ const translations = {
     privacyLink: 'Privacy policy',
 
     // FOOTER
-    footer: 'Websites for musicians and small businesses'
+    footer: 'Custom websites'
   }
 };

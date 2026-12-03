@@ -45,27 +45,6 @@ const io = new IntersectionObserver((entries) => {
 
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-// Reflektor: jemné svetlo ide za myšou. Bez myši alebo pri zníženom pohybe stojí na mieste.
-function initSpotlight() {
-  const light = document.querySelector('.spotlight');
-  const moves = matchMedia('(hover:hover) and (pointer:fine)').matches
-    && !matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!light || !moves) return;
-
-  let frame = 0;
-  window.addEventListener('pointermove', e => {
-    if (frame) return;
-    const { clientX, clientY } = e;
-    frame = requestAnimationFrame(() => {
-      frame = 0;
-      light.style.setProperty('--sx', clientX + 'px');
-      light.style.setProperty('--sy', clientY + 'px');
-    });
-  }, { passive: true });
-}
-
-initSpotlight();
-
 // Kontaktný formulár
 // WEB3FORMS_KEY: bezplatný kľúč z https://web3forms.com (správy chodia na email).
 // Je verejný – je určený na to, aby bol v kóde stránky. Kým je prázdny,

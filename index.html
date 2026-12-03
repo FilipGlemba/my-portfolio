@@ -9,13 +9,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>Filip Glemba — Weby pre kapely a hudobníkov</title>
+    <title>Filip Glemba — tvorba webov</title>
     <meta
       name="description"
-      content="Filip Glemba — muzikant, ktorý robí weby. Weby pre kapely, hudobníkov a podujatia, osobné portfóliá a weby pre menšie firmy. Slovensko."
+      content="Filip Glemba robí weby na mieru pre firmy, kapely aj jednotlivcov – od prezentácie po e-shop. Rýchle, prehľadné a dobré na mobile. Slovensko."
     />
     <meta name="author" content="Filip Glemba" />
-    <meta name="theme-color" content="#14110e" />
+    <meta name="theme-color" content="#ffffff" />
 
     <!-- Značka "js" na <html>: animácie .reveal skryjú obsah len vtedy, keď
          beží JavaScript, ktorý ho potom zobrazí. Bez JS je všetko viditeľné. -->
@@ -25,10 +25,10 @@
 
     <!-- Open Graph / social preview -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Filip Glemba — Weby pre kapely a hudobníkov" />
+    <meta property="og:title" content="Filip Glemba — tvorba webov" />
     <meta
       property="og:description"
-      content="Weby pre kapely, hudobníkov a podujatia. Koncerty, hudba a booking na jednom mieste."
+      content="Weby na mieru pre firmy, kapely aj jednotlivcov – od prezentácie po e-shop."
     />
     <meta property="og:site_name" content="Filip Glemba" />
     <meta property="og:locale" content="sk_SK" />
@@ -40,19 +40,19 @@
     <meta property="og:image" content="https://filip-glemba.vercel.app/assets/img/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Filip Glemba – muzikant, ktorý robí weby pre kapely, hudobníkov a podujatia" />
+    <meta property="og:image:alt" content="Filip Glemba – tvorba webov" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://filip-glemba.vercel.app/assets/img/og.png" />
-    <meta name="twitter:title" content="Filip Glemba — Weby pre kapely a hudobníkov" />
+    <meta name="twitter:title" content="Filip Glemba — tvorba webov" />
     <meta
       name="twitter:description"
-      content="Weby pre kapely, hudobníkov a podujatia. Koncerty, hudba a booking na jednom mieste."
+      content="Weby na mieru pre firmy, kapely aj jednotlivcov – od prezentácie po e-shop."
     />
 
     <link
       rel="icon"
       type="image/svg+xml"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314110e'/%3E%3Ctext x='30' y='43' font-family='system-ui,sans-serif' font-weight='700' font-size='30' letter-spacing='-2' fill='%23f4eee3' text-anchor='middle'%3EFG%3C/text%3E%3Ccircle cx='52' cy='41' r='3' fill='%23c8362c'/%3E%3C/svg%3E"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b3261e'/%3E%3Ctext x='30' y='43' font-family='system-ui,sans-serif' font-weight='700' font-size='30' letter-spacing='-2' fill='%23ffffff' text-anchor='middle'%3EFG%3C/text%3E%3C/svg%3E"
     />
 
     <!-- Kanonická URL — stránka beží aj na filipglemba.github.io/my-portfolio/,
@@ -67,9 +67,9 @@
         "@type": "Person",
         "name": "Filip Glemba",
         "url": "https://filip-glemba.vercel.app/",
-        "image": "https://filip-glemba.vercel.app/assets/img/profilovka.jpg",
-        "jobTitle": "Web Developer — websites for bands and musicians",
-        "description": "Musician and web developer from Slovakia. Builds websites for bands, musicians and events, personal portfolios and small business websites. Student at SSOSTA (Information and Digital Technologies).",
+        "image": "https://filip-glemba.vercel.app/assets/img/foto/filip-harmonika.jpg",
+        "jobTitle": "Web Developer",
+        "description": "Web developer from Slovakia who also plays the accordion. Builds custom websites for businesses, bands and individuals, from presentation sites to online shops. Student at SSOSTA (Information and Digital Technologies).",
         "sameAs": ["https://github.com/FilipGlemba"],
         "knowsAbout": ["HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS", "Node.js", "Express", "PHP", "MySQL", "MongoDB", "Prisma", "Git"]
       }
@@ -84,12 +84,9 @@
   <body>
     <a class="skip-link" href="#main" data-i18n="skipLink">Preskočiť na obsah</a>
 
-    <!-- Reflektor: svetlo za myšou, čisto dekoratívne (main.js, initSpotlight) -->
-    <div class="spotlight" aria-hidden="true"></div>
-
     <!-- ═══ NAV ═══ -->
     <nav id="nav">
-      <a href="#hero" class="logo"><img src="assets/img/profilovka-64.webp" alt="" width="32" height="32" /><span>Filip Glemba</span></a>
+      <a href="#hero" class="logo"><img src="assets/img/foto/filip-avatar-96.webp" alt="" width="32" height="32" /><span>Filip Glemba</span></a>
 
       <ul class="nav-links" id="nav-links">
         <li><a href="#services" data-i18n="servicesNav">Služby</a></li>
@@ -109,36 +106,33 @@
     <main id="main">
     <!-- ═══ HERO ═══ -->
     <section id="hero">
-      <!-- WebP vo veľkosti podľa zariadenia; JPG je záloha pre staré prehliadače. -->
-      <picture>
-        <source type="image/webp" srcset="assets/img/profilovka-260.webp 260w" sizes="84px" />
-        <img class="hero-photo" src="assets/img/profilovka.jpg" alt="Filip Glemba v kroji" width="84" height="84" />
-      </picture>
+      <div class="hero-text">
+        <h1 class="h-title" data-i18n="heroTitle">Som Filip a robím weby.</h1>
 
-      <h1 class="h-title" data-i18n="heroTitle">Muzikant, ktorý robí weby.</h1>
+        <p class="h-desc" data-i18n="heroDesc">
+          Pre firmy, kapely aj jednotlivcov – od jednoduchej prezentácie po e-shop. Rýchle, prehľadné a dobré na mobile.
+        </p>
 
-      <p class="h-desc" data-i18n="heroDesc">
-        Kapelám, hudobníkom a podujatiam robím weby, kde fanúšikovia nájdu koncerty, hudbu aj kontakt na booking – bez hľadania po Facebooku.
-      </p>
+        <div class="h-actions">
+          <a href="#contact" class="btn-solid" data-i18n="heroCta">Konzultácia zdarma</a>
+          <a href="#projects" class="btn-line" data-i18n="viewProjects">Ukážky práce</a>
+        </div>
 
-      <div class="h-actions">
-        <a href="#contact" class="btn-solid" data-i18n="heroCta">Konzultácia zdarma</a>
-        <a href="#projects" class="btn-line" data-i18n="viewProjects">Ukážky práce</a>
+        <!-- Živá vlna: zapne sa, keď bude nahrávka harmoniky -->
+        <div id="hero-wave" hidden></div>
       </div>
 
-      <!-- Živá vlna: zapne sa, keď bude nahrávka harmoniky -->
-      <div id="hero-wave" hidden></div>
-
-      <div id="hero-work">
+      <figure class="hero-photo">
         <img
-          src="assets/img/projects/fitgear-1280.webp"
-          srcset="assets/img/projects/fitgear-640.webp 640w, assets/img/projects/fitgear-1280.webp 1280w"
-          sizes="(max-width: 1020px) 100vw, 980px"
-          alt="FitGear e-shop"
-          width="1280"
-          height="800"
+          src="assets/img/foto/filip-harmonika-900.webp"
+          srcset="assets/img/foto/filip-harmonika-560.webp 560w, assets/img/foto/filip-harmonika-900.webp 900w, assets/img/foto/filip-harmonika-1200.webp 1200w"
+          sizes="(max-width: 700px) 460px, 40vw"
+          alt="Filip Glemba s akordeónom"
+          width="1200"
+          height="1500"
+          fetchpriority="high"
         />
-      </div>
+      </figure>
     </section>
 
     <!-- ═══ SERVICES ═══ -->
@@ -150,14 +144,14 @@
 
         <div class="svc-grid">
           <article class="svc svc-main reveal">
-            <span class="svc-tag" data-i18n="svcMainTag">Hlavné zameranie</span>
-            <h3 class="svc-title" data-i18n="svcBandTitle">Web pre kapelu alebo hudobníka</h3>
-            <p class="svc-desc" data-i18n="svcBandDesc">Jedno miesto, kde fanúšikovia aj organizátori nájdu všetko podstatné. Termíny koncertov si vieš meniť sám.</p>
+            <span class="svc-tag" data-i18n="svcMainTag">Od návrhu po spustenie</span>
+            <h3 class="svc-title" data-i18n="svcBusinessTitle">Web pre firmu alebo živnosť</h3>
+            <p class="svc-desc" data-i18n="svcBusinessDesc">Prezentačný web pre kaderníctvo, reštauráciu, remeselníka či kanceláriu – aby ťa ľudia našli na Googli a hneď vedeli, čo ponúkaš.</p>
             <ul class="svc-list">
-              <li data-i18n="svcBand1">Koncerty a termíny</li>
-              <li data-i18n="svcBand2">Hudba zo Spotify a YouTube</li>
-              <li data-i18n="svcBand3">Galéria a press kit na stiahnutie</li>
-              <li data-i18n="svcBand4">Kontakt a formulár na booking</li>
+              <li data-i18n="svcBusiness1">Služby a cenník</li>
+              <li data-i18n="svcBusiness2">Fotky a referencie</li>
+              <li data-i18n="svcBusiness3">Otváracie hodiny a mapa</li>
+              <li data-i18n="svcBusiness4">Kontaktný formulár</li>
             </ul>
           </article>
 
@@ -173,17 +167,17 @@
 
           <article class="svc reveal">
             <h3 class="svc-title" data-i18n="svcPortfolioTitle">Osobné portfólio</h3>
-            <p class="svc-desc" data-i18n="svcPortfolioDesc">Pre hudobníkov, fotografov, študentov či freelancerov, ktorí sa chcú ukázať. Ako toto, ktoré práve čítaš.</p>
+            <p class="svc-desc" data-i18n="svcPortfolioDesc">Pre fotografov, hudobníkov, študentov či freelancerov, ktorí sa chcú ukázať. Ako toto, ktoré práve čítaš.</p>
           </article>
 
           <article class="svc reveal d1">
-            <h3 class="svc-title" data-i18n="svcBusinessTitle">Web pre menšiu firmu</h3>
-            <p class="svc-desc" data-i18n="svcBusinessDesc">Prezentačný web pre kaderníctvo, reštauráciu či remeselníka – služby, otváracie hodiny a kontakt.</p>
+            <h3 class="svc-title" data-i18n="svcBandTitle">Web pre kapelu alebo hudobníka</h3>
+            <p class="svc-desc" data-i18n="svcBandDesc">Koncerty, hudba, galéria a kontakt na booking na jednom mieste. Termíny si vieš meniť sám.</p>
           </article>
 
           <article class="svc reveal d2">
             <h3 class="svc-title" data-i18n="svcCareTitle">Správa webu</h3>
-            <p class="svc-desc" data-i18n="svcCareDesc">Pridám nové koncerty, fotky a zmením texty, aby si sa o web nemusel starať.</p>
+            <p class="svc-desc" data-i18n="svcCareDesc">Pridám nové fotky, termíny a texty, aby si sa o web nemusel starať.</p>
           </article>
         </div>
 
@@ -225,19 +219,8 @@
 
         <!-- Setlist: screenshot prepína čisté CSS (:hover, :focus-within), takže funguje aj bez JS -->
         <ol class="setlist reveal">
-          <li class="set-item">
-            <span class="set-num">01</span>
-            <div class="set-body">
-              <h3 class="set-name">NotaFlow</h3>
-              <p class="set-type" data-i18n="setTypeApp">Aplikácia pre kapely</p>
-              <p class="set-desc" data-i18n="notaflowDesc">
-                Kapela má noty, setlisty a zmluvy na jednom mieste – na pódiu stačí mobil. Aplikácia na webe aj pre Android a iOS, práca SOČ v dvojčlennom tíme; ja robím serverovú časť, archív nôt a PDF zmluvy.
-              </p>
-            </div>
-          </li>
-
           <li class="set-item has-shot is-default">
-            <span class="set-num">02</span>
+            <span class="set-num">01</span>
             <div class="set-body">
               <h3 class="set-name"><a href="https://fitgear-eshop.vercel.app" target="_blank" rel="noopener">FitGear</a></h3>
               <p class="set-type" data-i18n="setTypeShop">Full-stack e-shop</p>
@@ -261,13 +244,34 @@
             />
           </li>
 
-          <li class="set-item">
-            <span class="set-num">03</span>
+          <li class="set-item has-shot">
+            <span class="set-num">02</span>
             <div class="set-body">
               <h3 class="set-name">Mozaika</h3>
               <p class="set-type" data-i18n="setTypeBand">Web kapely</p>
               <p class="set-desc" data-i18n="mozaikaDesc">
                 Web mojej folklórnej kapely Mozaika z Liptova s rezervačným formulárom (PHP, PHPMailer). Čoskoro naživo.
+              </p>
+            </div>
+            <img
+              class="set-shot"
+              src="assets/img/projects/mozaika-1280.webp"
+              srcset="assets/img/projects/mozaika-640.webp 640w, assets/img/projects/mozaika-1280.webp 1280w"
+              sizes="(min-width: 1001px) 540px, 100vw"
+              alt="Web kapely Mozaika"
+              width="1280"
+              height="800"
+              loading="lazy"
+            />
+          </li>
+
+          <li class="set-item">
+            <span class="set-num">03</span>
+            <div class="set-body">
+              <h3 class="set-name">NotaFlow</h3>
+              <p class="set-type" data-i18n="setTypeApp">Aplikácia pre kapely</p>
+              <p class="set-desc" data-i18n="notaflowDesc">
+                Kapela má noty, setlisty a zmluvy na jednom mieste – na pódiu stačí mobil. Aplikácia na webe aj pre Android a iOS, práca SOČ v dvojčlennom tíme; ja robím serverovú časť, archív nôt a PDF zmluvy.
               </p>
             </div>
           </li>
@@ -289,6 +293,19 @@
     <!-- ═══ ABOUT ═══ -->
     <section id="about">
       <div class="about-grid">
+        <figure class="about-photo reveal">
+          <img
+            src="assets/img/foto/filip-portret-900.webp"
+            srcset="assets/img/foto/filip-portret-560.webp 560w, assets/img/foto/filip-portret-900.webp 900w"
+            sizes="(max-width: 700px) 420px, 36vw"
+            alt="Filip Glemba v kroji"
+            width="900"
+            height="1125"
+            loading="lazy"
+          />
+        </figure>
+
+        <div>
         <h2 class="about-title reveal">
           <span data-i18n="codeHeading">Hudba a kód</span><br /><span
             data-i18n="codeBecause"
@@ -296,7 +313,6 @@
           ><br /><span data-i18n="codeEnjoy">stretávajú.</span>
         </h2>
 
-        <div>
         <!-- PRVÝ ODSTAVEC - ako som sa dostal k akordeónu -->
         <p class="about-p reveal d1" data-i18n="aboutDesc1">
           Na akordeón ma mama prihlásila, keď som mal päť. Spočiatku som ho nemal rád – u učiteľa som celú hodinu nezahral ani tón, hoci doma mi to išlo bez problémov. Zlom prišiel v detskom folklórnom súbore Liptáčik, kde som sa rýchlo posunul. Dnes aktívne hrávam vo FS Liptov a v kapele Mozaika. Takisto po deviatich rokoch na ZUŠ v štúdiu pokračujem.
@@ -307,9 +323,9 @@
           K webom som sa dostal sám – zaujímalo ma, ako fungujú, tak som skúšal. Naplno ma to chytilo v deviatom ročníku na Web Developer kurze v Bratislave, kde vznikli aj prvé kroky k tomuto portfóliu. Dnes robím v HTML, CSS a JavaScripte, väčšie projekty v Reacte a Next.js, a študujem na SSOSTA (Informačné a digitálne technológie, 3. ročník).
         </p>
 
-        <!-- TRETÍ ODSTAVEC - prečo weby pre kapely -->
+        <!-- TRETÍ ODSTAVEC - prečo weby -->
         <p class="about-p reveal d3" data-i18n="aboutDesc3">
-          Prečo weby pre kapely? Keď chcem zistiť, kde hrá nejaká kapela, prvé, čo urobím, je Google. A väčšinou nájdem len Facebook s termínmi spred roka. Vlastný web dá kapele viditeľnosť a jedno miesto, kde je všetko aktuálne – rýchle aj na mobile a bez sledovania návštevníkov.
+          Prečo weby? Baví ma, keď z nápadu vznikne niečo, čo ľudia naozaj používajú. Či ide o kapelu, kaderníctvo alebo e-shop, cieľ je rovnaký: web, ktorý je rýchly, dobre vyzerá na mobile a ľudia na ňom hneď nájdu, čo hľadajú.
         </p>
 
         <!-- ŠTVRTÝ ODSTAVEC - keď nekódujem ani nehrám -->
@@ -325,6 +341,39 @@
         <!-- TLAČIDLO "POROZPRÁVAJME SA" - odkaz na kontakt -->
         <a href="#contact" class="btn-solid reveal d3" data-i18n="letsChat">Porozprávajme sa →</a>
         </div>
+      </div>
+
+      <div class="photo-row reveal">
+        <div class="photo-grid">
+          <img
+            src="assets/img/foto/kapela-1400.webp"
+            srcset="assets/img/foto/kapela-800.webp 800w, assets/img/foto/kapela-1400.webp 1400w"
+            sizes="(max-width: 860px) 100vw, 50vw"
+            alt="Kapela Mozaika na lavičke s nástrojmi"
+            width="1400"
+            height="932"
+            loading="lazy"
+          />
+          <img
+            src="assets/img/foto/kroj-900.webp"
+            srcset="assets/img/foto/kroj-560.webp 560w, assets/img/foto/kroj-900.webp 900w"
+            sizes="(max-width: 860px) 50vw, 25vw"
+            alt="Detail liptovského kroja"
+            width="900"
+            height="1125"
+            loading="lazy"
+          />
+          <img
+            src="assets/img/foto/vysivka-1400.webp"
+            srcset="assets/img/foto/vysivka-800.webp 800w, assets/img/foto/vysivka-1400.webp 1400w"
+            sizes="(max-width: 860px) 50vw, 25vw"
+            alt="Červená výšivka na kroji"
+            width="1400"
+            height="932"
+            loading="lazy"
+          />
+        </div>
+        <p class="photo-credit"><span data-i18n="photoCredit">Fotky</span>: <a href="https://www.instagram.com/franciscus_forberger_/" target="_blank" rel="noopener">@franciscus_forberger_</a></p>
       </div>
     </section>
 
@@ -344,7 +393,7 @@
             <dd class="faq-a" data-i18n="faq2A">Jednoduchý web zvyčajne 2 – 4 týždne od chvíle, keď mám texty a fotky.</dd>
           </div>
           <div class="faq-item">
-            <dt class="faq-q" data-i18n="faq3Q">Môžem si koncerty a texty meniť sám?</dt>
+            <dt class="faq-q" data-i18n="faq3Q">Môžem si texty a fotky meniť sám?</dt>
             <dd class="faq-a" data-i18n="faq3A">Áno. Ukážem ti, ako na to – alebo to za teba urobím v rámci správy webu.</dd>
           </div>
           <div class="faq-item">
@@ -371,7 +420,7 @@
         </h2>
 
         <p class="c-sub reveal d1" data-i18n="contactDesc">
-          Máš kapelu, podujatie alebo potrebuješ web či portfólio? Napíš mi, čo potrebuješ – prvá konzultácia je zadarmo a ozvem sa do dvoch dní.
+          Potrebuješ web pre firmu, kapelu, podujatie alebo pre seba? Napíš mi, čo potrebuješ – prvá konzultácia je zadarmo a ozvem sa do dvoch dní.
         </p>
 
         <!-- KONTAKTNÝ FORMULÁR
@@ -391,10 +440,10 @@
             <label class="f-field"><span class="f-label" data-i18n="formType">Čo potrebuješ?</span>
               <select name="type" required>
                 <option value="" disabled selected data-i18n="formTypePick">Vyber…</option>
+                <option data-i18n="formTypeBusiness">Web pre firmu</option>
                 <option data-i18n="formTypeBand">Web pre kapelu alebo hudobníka</option>
                 <option data-i18n="formTypeEvent">Web pre podujatie</option>
                 <option data-i18n="formTypePortfolio">Osobné portfólio</option>
-                <option data-i18n="formTypeBusiness">Web pre firmu</option>
                 <option data-i18n="formTypeOther">Niečo iné</option>
               </select>
             </label>
@@ -430,7 +479,7 @@
     <!-- ═══ FOOTER ═══ -->
     <footer>
       <p>© 2026 Filip Glemba · <a href="privacy.html" data-i18n="privacyLink">Ochrana osobných údajov</a></p>
-      <p data-i18n="footer">Weby pre hudobníkov a menšie firmy</p>
+      <p data-i18n="footer">Weby na mieru</p>
     </footer>
 
     <script src="assets/js/translations.js"></script>

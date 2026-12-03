@@ -2,7 +2,8 @@
   ════════════════════════════════════════════════════════════════════════════════
   PORTFOLIO - CSS ŠTÝLY
   Autor: Filip
-  Popis: Tmavý vzhľad „Tmavé pódium“. Jedno písmo, jeden akcent, veľa priestoru.
+  Popis: Biely, jednoduchý vzhľad. Jedno písmo, jedna červená z výšivky kroja,
+         farbu dodávajú fotky.
   ════════════════════════════════════════════════════════════════════════════════
 */
 
@@ -50,32 +51,30 @@
 }
 
 /*
-  CSS VARIABLES - paleta „Tmavé pódium“.
-  --red je len pozadie a dekorácia (biely text 5.2:1), červený TEXT je vždy --red-text (5.8:1).
+  CSS VARIABLES - biela, atrament a červená z výšivky.
+  Kontrasty voči bielej: --ink 18:1, --ink2 10:1, --ink3 5.9:1, --red 6.6:1 (aj pre biely text na tlačidle).
 */
 :root {
-  --bg:       #14110e;  /* tma v sále */
-  --surface:  #1f1b17;  /* menu a polia formulára */
+  --bg:       #ffffff;
+  --surface:  #f6f4f1;  /* polia formulára, pozadie pod obrázkami */
 
-  --ink:      #f4eee3;  /* hlavný text */
-  --ink2:     #cfc6b8;  /* sekundárny text */
-  --ink3:     #a69d90;  /* tlmený text (7:1 na --bg) */
+  --ink:      #16130f;
+  --ink2:     #45403a;
+  --ink3:     #67605a;
 
-  --red:      #c8362c;
-  --red-text: #e8675d;
-  --red-bg:   rgba(200,54,44,.12);
+  --red:      #b3261e;
+  --red-bg:   rgba(179,38,30,.07);
 
-  --bd:       rgba(244,238,227,.1);
-  --bd2:      rgba(244,238,227,.22);
+  --bd:       rgba(22,19,15,.1);
+  --bd2:      rgba(22,19,15,.2);
 
   --ease:     cubic-bezier(0.16,1,0.3,1);
 
-  --ff-head:  'Manrope', system-ui, sans-serif;
   --ff-ui:    'Manrope', system-ui, sans-serif;
   --ff-mono:  'JetBrains Mono', monospace;
 
   --gutter:   clamp(1.25rem, 4vw, 3.5rem);
-  color-scheme:dark;
+  --radius:   18px;
 }
 
 *,*::before,*::after { box-sizing:border-box; margin:0; padding:0 }
@@ -88,19 +87,9 @@ body {
   overflow-x:hidden; -webkit-font-smoothing:antialiased;
 }
 
-img { max-width:100% }
+img { max-width:100%; display:block }
 
 ::selection { background:var(--red); color:#fff }
-
-/* ─── REFLEKTOR ─── */
-
-/* Teplé svetlo, ktoré ide za myšou (--sx/--sy nastavuje main.js). Bez myši stojí nad prvou obrazovkou.
-   Sekcie preto nemajú vlastné pozadie, inak by svetlo zakryli. */
-.spotlight {
-  position:fixed; inset:0; z-index:0; pointer-events:none;
-  background:radial-gradient(640px at var(--sx,50%) var(--sy,18%), rgba(232,190,140,.1), transparent 72%);
-}
-main, footer { position:relative; z-index:1 }
 
 /* ─── NAVIGAČNÁ LIŠTA ─── */
 
@@ -110,18 +99,19 @@ main, footer { position:relative; z-index:1 }
   width:max-content; max-width:calc(100% - 24px);
   display:flex; align-items:center; gap:2rem;
   padding:6px 8px;
-  background:rgba(31,27,23,.82); border:1px solid var(--bd); border-radius:99px;
-  backdrop-filter:blur(18px);
+  background:rgba(255,255,255,.86); border:1px solid var(--bd); border-radius:99px;
+  backdrop-filter:blur(18px); -webkit-backdrop-filter:blur(18px);
+  box-shadow:0 6px 24px rgba(22,19,15,.06);
   transition:box-shadow .3s;
 }
-#nav.up { box-shadow:0 12px 36px rgba(0,0,0,.45) }
+#nav.up { box-shadow:0 10px 30px rgba(22,19,15,.12) }
 
 .logo {
   display:inline-flex; align-items:center; gap:.55rem;
   font-size:14px; font-weight:700; letter-spacing:-.01em; white-space:nowrap;
   color:var(--ink); text-decoration:none;
 }
-.logo img { width:32px; height:32px; border-radius:50%; object-fit:cover; display:block }
+.logo img { width:32px; height:32px; flex:none; border-radius:50%; object-fit:cover }
 
 .nav-links { display:flex; gap:1.6rem; list-style:none }
 .nav-links a { font-size:13.5px; color:var(--ink3); text-decoration:none; transition:color .18s }
@@ -139,11 +129,11 @@ main, footer { position:relative; z-index:1 }
 
 .nav-btn {
   white-space:nowrap; padding:8px 16px;
-  background:var(--ink); color:var(--bg);
+  background:var(--ink); color:#fff;
   border-radius:99px; font-size:13px; font-weight:700; text-decoration:none;
-  transition:background .2s, color .2s;
+  transition:background .2s;
 }
-.nav-btn:hover { background:var(--red); color:#fff }
+.nav-btn:hover { background:var(--red) }
 
 /* Hamburger — zobrazí sa len pod 640px, kde sa .nav-links skryjú do panelu */
 .menu-toggle {
@@ -160,46 +150,36 @@ main, footer { position:relative; z-index:1 }
 
 /* ─── HERO ─── */
 
+/* Text naľavo, fotka s harmonikou napravo */
 #hero {
-  display:flex; flex-direction:column; align-items:center; text-align:center;
-  padding:7.5rem var(--gutter) 0; overflow:hidden;
-}
-
-.hero-photo {
-  width:84px; height:84px; border-radius:50%; object-fit:cover; display:block;
-  margin-bottom:1.5rem; filter:grayscale(1);
-  animation:up .75s .05s both;
+  max-width:1240px; margin:0 auto;
+  display:grid; grid-template-columns:1.15fr .85fr; align-items:center; gap:clamp(2.5rem,6vw,6rem);
+  padding:clamp(6.5rem,12vh,9rem) var(--gutter) clamp(3rem,7vw,6rem);
 }
 
 .h-title {
-  font-family:var(--ff-head); font-weight:700;
-  font-size:clamp(42px,6.4vw,92px);
-  line-height:1.02; letter-spacing:-.05em;
-  max-width:11.5em; margin-bottom:1.5rem; text-wrap:balance;
+  font-weight:700; font-size:clamp(38px,4.9vw,68px);
+  line-height:1.04; letter-spacing:-.045em; margin-bottom:1.5rem; text-wrap:balance;
   /* len posun, bez priehľadnosti — nadpis je hneď viditeľný (rýchlejšie LCP) */
   animation:rise .8s .1s both;
 }
 
 .h-desc {
-  font-size:clamp(16.5px,1.5vw,19px); color:var(--ink3);
-  line-height:1.6; max-width:34rem; margin-bottom:2rem;
+  font-size:clamp(16.5px,1.45vw,19px); color:var(--ink3);
+  line-height:1.65; max-width:33rem; margin-bottom:2.25rem;
   animation:up .75s .25s both;
 }
 
-.h-actions { display:flex; gap:10px; animation:up .75s .35s both }
+.h-actions { display:flex; flex-wrap:wrap; gap:10px; animation:up .75s .35s both }
 
 /* Živá vlna — prázdna, kým nie je nahrávka (atribút hidden) */
 #hero-wave { width:100%; max-width:560px; margin-top:2.5rem }
 
-/* Ukážka práce: screenshot vychádza zo spodku sekcie ako z kulís */
-#hero-work {
-  width:100%; max-width:980px; height:clamp(190px,34vw,430px);
-  margin-top:3.5rem; overflow:hidden;
-  border:1px solid var(--bd2); border-bottom:none; border-radius:16px 16px 0 0;
-  box-shadow:0 -10px 90px rgba(200,54,44,.18);
-  animation:up .9s .45s both;
+.hero-photo { animation:up .9s .2s both }
+.hero-photo img {
+  width:100%; height:auto; aspect-ratio:4/5; object-fit:cover;
+  max-height:calc(100svh - 9rem); border-radius:var(--radius); background:var(--surface);
 }
-#hero-work img { display:block; width:100%; height:auto }
 
 /* ─── TLAČIDLÁ ─── */
 
@@ -209,7 +189,7 @@ main, footer { position:relative; z-index:1 }
   font-weight:700; text-decoration:none;
   transition:background .2s, transform .15s;
 }
-.btn-solid:hover { background:#b02c23; transform:translateY(-1px) }
+.btn-solid:hover { background:#951f18; transform:translateY(-1px) }
 .btn-solid:active { transform:translateY(1px) }
 
 .btn-line {
@@ -218,17 +198,18 @@ main, footer { position:relative; z-index:1 }
   text-decoration:none;
   transition:border-color .18s, transform .15s;
 }
-.btn-line:hover { border-color:var(--ink2); transform:translateY(-1px) }
+.btn-line:hover { border-color:var(--ink); transform:translateY(-1px) }
 .btn-line:active { transform:translateY(1px) }
 
 /* ─── SPOLOČNÉ ŠTÝLY PRE SEKCIE ─── */
 
-.wrap { max-width:1240px; margin:0 auto; padding:clamp(5rem,11vw,9.5rem) var(--gutter) }
+.wrap { max-width:1240px; margin:0 auto; padding:clamp(4.5rem,10vw,8.5rem) var(--gutter) }
+#services .wrap { border-top:1px solid var(--bd) }
 
-.s-head { margin-bottom:clamp(2.5rem,5vw,4.5rem) }
+.s-head { margin-bottom:clamp(2.5rem,5vw,4rem) }
 
 .s-title {
-  font-family:var(--ff-head); font-size:clamp(34px,4.6vw,60px); font-weight:700;
+  font-size:clamp(32px,4.2vw,54px); font-weight:700;
   letter-spacing:-.04em; line-height:1.05;
 }
 
@@ -244,7 +225,7 @@ main, footer { position:relative; z-index:1 }
 .svc-main .svc-tag, .svc-main .svc-title, .svc-main .svc-desc { grid-column:1 }
 .svc-main .svc-list { grid-column:2; grid-row:1 / span 3; align-self:center; margin:0 }
 
-.svc-tag { font-size:14px; font-weight:600; color:var(--red-text) }
+.svc-tag { font-size:14px; font-weight:600; color:var(--red) }
 .svc-title { font-size:19px; font-weight:700; line-height:1.3; letter-spacing:-.015em; color:var(--ink); margin-bottom:.55rem }
 .svc-main .svc-title { font-size:clamp(26px,3vw,38px); letter-spacing:-.03em; line-height:1.15 }
 .svc-desc { font-size:15px; color:var(--ink3); line-height:1.65; max-width:52ch }
@@ -253,18 +234,18 @@ main, footer { position:relative; z-index:1 }
 .svc-list { list-style:none; margin-top:1.1rem; display:grid; gap:.55rem }
 .svc-list li { position:relative; padding-left:1.3rem; font-size:15px; color:var(--ink2) }
 .svc-main .svc-list li { font-size:18px; color:var(--ink) }
-.svc-list li::before { content:""; position:absolute; left:0; top:.8em; width:.8rem; height:1px; background:var(--red) }
+.svc-list li::before { content:""; position:absolute; left:0; top:.8em; width:.8rem; height:1.5px; background:var(--red) }
 
-/* AKO TO PREBIEHA - štyri kroky ako riadky partitúry */
+/* AKO TO PREBIEHA - štyri kroky */
 .process { margin-top:clamp(4rem,8vw,7rem) }
 .process-title { font-size:clamp(24px,2.6vw,32px); font-weight:700; letter-spacing:-.03em; color:var(--ink) }
 .steps { list-style:none; margin-top:1.75rem; display:grid; grid-template-columns:repeat(4,1fr); gap:2.5rem }
 .step { padding-top:1.1rem; border-top:1px solid var(--bd2) }
-.step-num { font-family:var(--ff-mono); font-size:12px; color:var(--red-text); letter-spacing:.08em }
+.step-num { font-family:var(--ff-mono); font-size:12px; color:var(--red); letter-spacing:.08em }
 .step-title { font-size:17px; font-weight:700; letter-spacing:-.01em; color:var(--ink); margin:.55rem 0 .3rem }
 .step-desc { font-size:14.5px; color:var(--ink3); line-height:1.6 }
 .process-cta {
-  display:inline-block; margin-top:2.25rem; font-weight:600; font-size:15px; color:var(--red-text);
+  display:inline-block; margin-top:2.25rem; padding-block:10px; margin-bottom:-10px; font-weight:700; font-size:15px; color:var(--red);
   text-decoration:underline; text-decoration-color:transparent; text-underline-offset:4px;
   transition:text-decoration-color .2s;
 }
@@ -272,15 +253,16 @@ main, footer { position:relative; z-index:1 }
 
 /* ─── SETLIST PROJEKTOV ─── */
 
-/* Projekty ako piesne na zozname. Na počítači je screenshot napravo a mení sa podľa
-   riadku (:hover aj :focus-within, bez JavaScriptu). Bez myši je pri každom riadku. */
+/* Projekty ako piesne na zozname. Na počítači je screenshot napravo pri svojom riadku
+   a mení sa podľa riadku (:hover aj :focus-within, bez JavaScriptu). Bez myši je pri každom riadku. */
+#projects { background:var(--surface) }
 .setlist { list-style:none; position:relative }
 
 .set-item {
   display:grid; grid-template-columns:3.25rem 1fr; gap:0 .5rem;
-  padding:1.6rem 0; border-top:1px solid var(--bd);
+  padding:1.6rem 0; border-top:1px solid var(--bd2);
 }
-.set-item:last-child { border-bottom:1px solid var(--bd) }
+.set-item:last-child { border-bottom:1px solid var(--bd2) }
 
 .set-num { font-family:var(--ff-mono); font-size:12.5px; color:var(--ink3); padding-top:.95rem }
 .set-body { min-width:0 }
@@ -290,15 +272,16 @@ main, footer { position:relative; z-index:1 }
   color:var(--ink); transition:color .25s;
 }
 .set-name a { color:inherit; text-decoration:none }
-.set-type { font-size:14px; font-weight:600; color:var(--red-text); margin-top:.25rem }
+.set-type { font-size:14px; font-weight:600; color:var(--red); margin-top:.25rem }
 .set-desc { font-size:15px; color:var(--ink3); line-height:1.65; max-width:50ch; margin-top:.5rem }
 .set-links { display:flex; gap:1.25rem; margin-top:.35rem }
-.set-links a { font-size:14px; color:var(--ink2); padding:.45rem 0; text-underline-offset:3px }
-.set-links a:hover { color:var(--ink) }
+.set-links a { font-size:14px; font-weight:600; color:var(--ink2); padding:.75rem 0; text-underline-offset:3px }
+.set-links a:hover { color:var(--red) }
 
 .set-shot {
   display:block; width:100%; height:auto; margin-top:1.25rem;
-  border:1px solid var(--bd2); border-radius:12px; background:var(--surface);
+  border:1px solid var(--bd); border-radius:12px; background:var(--bg);
+  box-shadow:0 18px 50px rgba(22,19,15,.12);
   grid-column:1 / -1;
 }
 
@@ -309,7 +292,6 @@ main, footer { position:relative; z-index:1 }
     /* vedľa vlastného riadku: 56/52 a 44/52 z jeho šírky */
     position:absolute; top:1.6rem; left:107.7%; width:84.6%; margin:0;
     opacity:0; transform:translateY(10px) scale(.985);
-    box-shadow:0 26px 70px rgba(0,0,0,.55);
     transition:opacity .35s var(--ease), transform .45s var(--ease);
     pointer-events:none;
   }
@@ -324,22 +306,32 @@ main, footer { position:relative; z-index:1 }
 
 /* ─── O MNE ─── */
 
-#about { max-width:1240px; margin:0 auto; padding:clamp(4rem,9vw,8rem) var(--gutter) }
+#about { max-width:1240px; margin:0 auto; padding:clamp(4.5rem,10vw,8.5rem) var(--gutter) }
 
 .about-grid { display:grid; grid-template-columns:5fr 7fr; gap:3rem clamp(3rem,7vw,7rem); align-items:start }
+.about-photo img { width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; border-radius:var(--radius); background:var(--surface) }
 .about-title {
-  font-size:clamp(34px,4.6vw,60px); font-weight:700; line-height:1.05; letter-spacing:-.04em;
+  font-size:clamp(32px,4.2vw,54px); font-weight:700; line-height:1.05; letter-spacing:-.04em; margin-bottom:1.75rem;
 }
 .about-p { font-size:17px; color:var(--ink2); line-height:1.8; margin-bottom:1.1rem; max-width:62ch }
 
 /* Podpis sa pri zobrazení odkryje zľava doprava, akoby sa práve písal */
 .signature { color:var(--ink); margin:1.75rem 0 2rem }
-.signature-svg { display:block; width:150px; height:auto }
+.signature-svg { width:150px; height:auto }
 .js .signature .signature-svg { clip-path:inset(0 100% 0 0); transition:clip-path 1.6s cubic-bezier(.55,.1,.35,1) .35s }
 .js .signature.in .signature-svg { clip-path:inset(0 0 0 0) }
 
+/* Pás fotiek z pódia: kapela, kroj, výšivka */
+.photo-row { margin-top:clamp(3.5rem,7vw,6rem) }
+.photo-grid { display:grid; grid-template-columns:2fr 1fr 1fr; gap:12px }
+.photo-grid img { width:100%; height:clamp(220px,30vw,420px); object-fit:cover; object-position:50% 25%; border-radius:14px; background:var(--surface) }
+.photo-credit { margin-top:.85rem; font-size:13px; color:var(--ink3) }
+.photo-credit a { color:var(--ink2); text-underline-offset:3px; display:inline-block; padding-block:12px; margin-block:-12px }
+.photo-credit a:hover { color:var(--red) }
+
 /* ─── ČASTÉ OTÁZKY ─── */
 
+#faq .wrap { border-top:1px solid var(--bd) }
 .faq-grid { display:grid; grid-template-columns:1fr 1fr; gap:2.5rem 5rem }
 .faq-item { padding-top:1.25rem; border-top:1px solid var(--bd) }
 .faq-q { font-size:18px; font-weight:700; letter-spacing:-.015em; color:var(--ink); margin-bottom:.4rem; line-height:1.35 }
@@ -347,7 +339,7 @@ main, footer { position:relative; z-index:1 }
 
 /* ─── KONTAKT ─── */
 
-#contact { text-align:center; padding:clamp(5rem,11vw,9.5rem) var(--gutter) }
+#contact { background:var(--surface); text-align:center; padding:clamp(5rem,11vw,9rem) var(--gutter) }
 .c-inner { max-width:1000px; margin:0 auto }
 
 .c-title { font-size:clamp(38px,7vw,92px); font-weight:700; line-height:1; letter-spacing:-.05em; margin-bottom:1.2rem }
@@ -364,43 +356,40 @@ html:not(.js) .c-form { display:none }
 .f-field select,
 .f-field textarea {
   font:inherit; font-size:15px; color:var(--ink);
-  background:var(--surface); border:1px solid var(--bd2); border-radius:10px;
+  background:var(--bg); border:1px solid var(--bd2); border-radius:10px;
   padding:.8rem .95rem; width:100%;
   transition:border-color .2s, box-shadow .2s;
 }
 .f-field textarea { resize:vertical; min-height:130px }
 .f-field input:focus,
 .f-field select:focus,
-.f-field textarea:focus {
-  outline:none; border-color:var(--red-text); box-shadow:0 0 0 1px var(--red-text);
-}
+.f-field textarea:focus { outline:none; border-color:var(--ink); box-shadow:0 0 0 1px var(--ink) }
 /* Chyba sa ukáže až po tom, čo s poľom človek pracoval (nie hneď pri načítaní) */
 .f-field input:user-invalid,
 .f-field select:user-invalid,
-.f-field textarea:user-invalid { border-color:var(--red-text); background:var(--red-bg) }
+.f-field textarea:user-invalid { border-color:var(--red); background:var(--red-bg) }
 .f-hp { position:absolute; left:-9999px; opacity:0 }
 .f-submit { align-self:flex-start; border:none; cursor:pointer }
 .f-submit:disabled { opacity:.6; cursor:wait }
 .f-status { font-size:14.5px; min-height:1.2em }
 .f-status[data-state="ok"] { color:var(--ink) }
-.f-status[data-state="error"] { color:var(--red-text) }
+.f-status[data-state="error"] { color:var(--red) }
 .f-note { font-size:13px; color:var(--ink3) }
 .f-note a { color:var(--ink2); text-underline-offset:3px }
 
 /* Alternatíva k formuláru: email a GitHub v jednom riadku */
 .c-alt { margin-top:2.75rem; font-size:14.5px; color:var(--ink3); display:flex; gap:.6rem; justify-content:center; flex-wrap:wrap }
 .c-alt a { color:var(--ink); text-underline-offset:3px }
-.c-alt a:hover { color:var(--red-text) }
+.c-alt a:hover { color:var(--red) }
 
 /* ─── PÄTA ─── */
 
 footer {
   max-width:1240px; margin:0 auto; padding:1.5rem var(--gutter);
-  border-top:1px solid var(--bd);
   display:flex; justify-content:space-between; align-items:center; gap:1rem;
 }
 footer p { font-size:13px; color:var(--ink3) }
-footer a { color:var(--ink3); text-underline-offset:3px; transition:color .2s }
+footer a { color:var(--ink3); text-underline-offset:3px; transition:color .2s; display:inline-block; padding-block:12px; margin-block:-12px }
 footer a:hover { color:var(--ink) }
 
 /* ─── ANIMÁCIE ─── */
@@ -420,7 +409,7 @@ footer a:hover { color:var(--ink) }
 /* Odkaz „Preskočiť na obsah“ — viditeľný len pri ovládaní klávesnicou */
 .skip-link {
   position:fixed; top:.75rem; left:.75rem; z-index:1000;
-  background:var(--ink); color:var(--bg); padding:.7rem 1.1rem; border-radius:6px;
+  background:var(--ink); color:#fff; padding:.7rem 1.1rem; border-radius:6px;
   font-weight:600; text-decoration:none; transform:translateY(-200%); transition:transform .2s;
 }
 .skip-link:focus { transform:translateY(0) }
@@ -432,7 +421,7 @@ footer a:hover { color:var(--ink) }
 }
 
 /* Jasný fokus pre klávesnicu na všetkom klikateľnom */
-:focus-visible { outline:2px solid var(--red-text); outline-offset:3px; border-radius:4px }
+:focus-visible { outline:2px solid var(--red); outline-offset:3px; border-radius:4px }
 .f-field input:focus-visible,
 .f-field select:focus-visible,
 .f-field textarea:focus-visible { outline:none }
@@ -441,7 +430,7 @@ footer a:hover { color:var(--ink) }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior:auto }
   *, *::before, *::after { animation:none !important; transition:none !important }
-  .js .reveal, .h-title, .h-desc, .h-actions, .hero-photo, #hero-work { opacity:1 !important; transform:none !important }
+  .js .reveal, .h-title, .h-desc, .h-actions, .hero-photo { opacity:1 !important; transform:none !important }
   .js .signature .signature-svg { clip-path:none }
 }
 
@@ -452,19 +441,32 @@ footer a:hover { color:var(--ink) }
   .steps { grid-template-columns:1fr 1fr }
 }
 
-@media(max-width:800px) {
+@media(max-width:860px) {
   .svc-main { grid-template-columns:1fr }
   .svc-main .svc-list { grid-column:1; grid-row:auto; margin-top:1.25rem }
+  /* Fotky si držia pomer strán, aby sa neorezávali hlavy */
+  .photo-grid { grid-template-columns:1fr 1fr }
+  .photo-grid img { height:auto; aspect-ratio:4/5 }
+  .photo-grid img:first-child { grid-column:1 / -1; aspect-ratio:3/2 }
+}
+
+/* Hero a O mne ostávajú v dvoch stĺpcoch až po 700 px (tablet bez prázdneho miesta) */
+@media(max-width:700px) {
+  #hero { grid-template-columns:1fr; padding-top:6.5rem }
+  .hero-photo { max-width:460px }
   .about-grid { grid-template-columns:1fr }
+  .about-photo { max-width:420px }
 }
 
 @media(max-width:640px) {
   #nav { width:calc(100% - 24px); justify-content:space-between; gap:.5rem; border-radius:28px }
   .menu-toggle { display:flex }
+  .lang-btn { min-height:44px }
   .nav-links {
     position:absolute; top:calc(100% + 8px); left:0; right:0;
     flex-direction:column; gap:0; padding:.5rem 1.25rem;
-    background:rgba(31,27,23,.98); border:1px solid var(--bd); border-radius:18px;
+    background:#fff; border:1px solid var(--bd); border-radius:18px;
+    box-shadow:0 12px 30px rgba(22,19,15,.1);
     max-height:0; overflow:hidden; opacity:0; visibility:hidden;
     transition:max-height .3s var(--ease), opacity .25s, visibility 0s .3s;
   }
@@ -473,8 +475,7 @@ footer a:hover { color:var(--ink) }
   .nav-links li:last-child a { border-bottom:none }
   #nav.menu-open .nav-links { max-height:240px; opacity:1; visibility:visible; transition:max-height .3s var(--ease), opacity .25s }
 
-  .hero-photo { width:68px; height:68px }
-  .h-actions { flex-direction:column; align-self:stretch }
+  .h-actions { flex-direction:column }
   .h-actions a { text-align:center }
   .faq-grid { grid-template-columns:1fr; gap:1.75rem }
   .f-row { grid-template-columns:1fr }
