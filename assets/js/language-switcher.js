@@ -24,6 +24,10 @@ function updatePageLanguage(lang) {
     const text = t[el.dataset.i18n];
     if (text !== undefined) el.textContent = text;
   });
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+    const text = t[el.dataset.i18nPlaceholder];
+    if (text !== undefined) el.placeholder = text;
+  });
 
   // Tlačidlo ukazuje jazyk, NA KTORÝ sa prepne
   const other = lang === 'sk' ? 'en' : 'sk';

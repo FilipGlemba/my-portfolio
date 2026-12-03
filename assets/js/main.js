@@ -67,8 +67,8 @@ if (form) {
     if (data.botcheck) return;
 
     if (!WEB3FORMS_KEY) {
-      const body = `${data.message}\n\n${t('formType')} ${data.type}\n${data.when ? t('formWhen').replace(/ \(.*\)$/, '') + ' ' + data.when + '\n' : ''}\n${data.name}\n${data.email}`;
-      window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Web – ' + data.type)}&body=${encodeURIComponent(body)}`;
+      const body = `${data.message}\n\n${data.name}\n${data.email}`;
+      window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Web – ' + data.name)}&body=${encodeURIComponent(body)}`;
       // Bez poštového programu sa nič neotvorí — návštevník musí vedieť, čo ďalej.
       status.textContent = t('formOpening');
       status.dataset.state = 'ok';
@@ -84,12 +84,10 @@ if (form) {
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
           access_key: WEB3FORMS_KEY,
-          subject: `Web – ${data.type} (${data.name})`,
+          subject: `Web – ${data.name}`,
           from_name: 'Portfólio – kontaktný formulár',
           name: data.name,
           email: data.email,
-          type: data.type,
-          when: data.when,
           message: data.message,
         }),
       });
