@@ -54,6 +54,9 @@ const translations = {
     setTypeShop: 'Full-stack e-shop',
     setTypeBand: 'Web kapely',
     mozaikaDesc: 'Web mojej folklórnej kapely Mozaika z Liptova s rezervačným formulárom (PHP, PHPMailer). Čoskoro naživo.',
+    setTypeGame: 'Vzdelávacia hra',
+    sortitDesc: 'Hra, v ktorej triediš padajúci odpad do správnych košov, kým nedopadne. Projekt na súťaž z angličtiny (SDG 12) v Reacte, po slovensky aj po anglicky, so spoločným rebríčkom pre celú triedu.',
+    openGame: 'Hra ↗',
 
     // ABOUT
     codeHeading: 'Hudba a kód',
@@ -153,6 +156,9 @@ const translations = {
     setTypeShop: 'Full-stack online store',
     setTypeBand: 'Band website',
     mozaikaDesc: 'The website of my folk band Mozaika from the Liptov region, with a booking form (PHP, PHPMailer). Launching soon.',
+    setTypeGame: 'Educational game',
+    sortitDesc: 'A game where you sort falling waste into the right bins before it lands. Built in React for an English-language competition (SDG 12), in Slovak and English, with a shared leaderboard for the whole class.',
+    openGame: 'Play the game ↗',
 
     // ABOUT
     codeHeading: 'Where music',

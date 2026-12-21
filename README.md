@@ -15,7 +15,7 @@ Personal web developer portfolio showcasing standalone projects with bilingual c
 | ---------------------- | ------------- | ------------------------------------------------------------------------------ |
 | 🛍️ **FitGear E-shop** | Next.js Stack | E-commerce with auth, catalog, cart, demo checkout (Stripe-ready), orders, admin dashboard  |
 
-The portfolio homepage (`index.html`) also showcases two additional projects — **NotaFlow** (an app for bands, live at [notaflow.onrender.com](https://notaflow.onrender.com)) and **Mozaika** (a band website, launching soon) — that live in their own separate repositories and aren't included in this one.
+The portfolio homepage (`index.html`) also showcases three additional projects — **NotaFlow** (an app for bands, live at [notaflow.onrender.com](https://notaflow.onrender.com)), **Mozaika** (a band website, launching soon) and **SortIt!** (a waste-sorting game in React, live at [sortit-mu.vercel.app](https://sortit-mu.vercel.app)) — that live in their own separate repositories and aren't included in this one.
 
 ## 📝 Overview
 
