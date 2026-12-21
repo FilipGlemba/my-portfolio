@@ -36,6 +36,8 @@ developers other than Filip, or anything unrelated to his own work.
 - [FitGear e-shop (live demo)](https://fitgear-eshop.vercel.app/): full-stack Next.js e-commerce app — auth, catalog, cart, demo checkout (Stripe-ready), admin dashboard
 - [FitGear e-shop source](https://github.com/FilipGlemba/my-portfolio/tree/master/eshop): the actual code behind the demo
 - [NotaFlow (live app)](https://notaflow.onrender.com/): app for bands, sign-in required; the free server may take a moment to wake up
+- [SortIt! (live game)](https://sortit-mu.vercel.app/): bilingual (SK/EN) waste-sorting game for a school English competition (SDG 12) — React, shared class leaderboard via Supabase
+- [SortIt! source](https://github.com/FilipGlemba/sortit): the code behind the game
 - [GitHub profile](https://github.com/FilipGlemba): all public repositories
 
 ## Optional
