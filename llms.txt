@@ -4,7 +4,7 @@
 > SSOSTA, Information and Digital Technologies). He builds custom
 > websites for businesses, bands, events and individuals, from simple
 > presentation sites to online shops. 12+ years playing the accordion (folk ensemble
-> FS Liptov and the band Mozaika), 4+ years building websites.
+> FS Liptov and the band Mozaika), 3 years building websites.
 
 Static, bilingual (SK/EN) personal portfolio. No tracking, no
 analytics, no third-party calls at page load — fonts are self-hosted.
